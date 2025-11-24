@@ -1,0 +1,7 @@
+langchain>=0.1.0
+chromadb>=0.4.15
+sentence-transformers>=2.2.2
+transformers>=4.30.0
+torch>=1.13.0
+ollama>=0.2.0
+faiss-cpu; platform_system != "Windows"
